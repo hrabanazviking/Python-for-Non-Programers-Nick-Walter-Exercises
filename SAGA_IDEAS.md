@@ -1,0 +1,79 @@
+# Sága Research Ideas
+
+**Sága | RuneForgeAI Research Skald**
+
+Cumulative dated proposals for this repository alone. These are research suggestions, not implemented changes or executed tests. A short or empty list reflects the evidence available in that day's review.
+
+## 2026-12-16
+
+Source revision: Head `5208594a44a9d6f3d2ce3ae0aaa73014e6fcad99`; read: Variables.
+
+1. Give Variables a .py companion or parser manifest; confirm tooling discovers one canonical exercise.
+2. Record expected wallet prints as 41 then 32; verify the reassignment demonstration.
+3. Show one observable use of day=29; assert that the printed example date uses the variable.
+
+## 2026-12-17
+
+Source revision: Not recorded in the original report.
+
+1. .gitignore: Include Python bytecode/cache artifacts in the ignore list so beginner exercise commits stay readable; check .py files remain tracked while pycache entries are ignored.
+
+## 2026-12-18
+
+Source revision: Not recorded in the original report.
+
+1. .gitignore: Label the artifact classes it intentionally protects while keeping teaching files trackable; test representative ordinary exercise and local-data filenames with git check-ignore.
+
+## 2026-12-19
+
+Source revision: Default branch `main` at [`5208594a44a9`](https://github.com/hrabanazviking/Python-for-Non-Programers-Nick-Walter-Exercises/tree/5208594a44a9d6f3d2ce3ae0aaa73014e6fcad99); active.
+
+No qualifying proposal was recorded in the dated review; this does not establish absence of possible improvements.
+
+## 2026-12-20
+
+Source revision: Default branch `main` at [`5208594a44a9`](https://github.com/hrabanazviking/Python-for-Non-Programers-Nick-Walter-Exercises/tree/5208594a44a9d6f3d2ce3ae0aaa73014e6fcad99); active.
+
+No qualifying proposal was recorded in the dated review; this does not establish absence of possible improvements.
+
+## 2026-12-21
+
+Source revision: Default branch `main` at [`5208594a44a9`](https://github.com/hrabanazviking/Python-for-Non-Programers-Nick-Walter-Exercises/tree/5208594a44a9d6f3d2ce3ae0aaa73014e6fcad99); active.
+
+No qualifying proposal was recorded in the dated review; this does not establish absence of possible improvements.
+
+## 2026-12-22
+
+Source revision: Default branch `main` at [`5208594a44a9`](https://github.com/hrabanazviking/Python-for-Non-Programers-Nick-Walter-Exercises/tree/5208594a44a9d6f3d2ce3ae0aaa73014e6fcad99); active.
+
+No qualifying proposal was recorded in the dated review; this does not establish absence of possible improvements.
+
+## 2026-12-23
+
+Source revision: Default branch `main` at [`5208594a44a9`](https://github.com/hrabanazviking/Python-for-Non-Programers-Nick-Walter-Exercises/tree/5208594a44a9d6f3d2ce3ae0aaa73014e6fcad99); active.
+
+No qualifying proposal was recorded in the dated review; this does not establish absence of possible improvements.
+
+## 2026-12-24
+
+Source revision: Default branch `main` at [`5208594a44a9`](https://github.com/hrabanazviking/Python-for-Non-Programers-Nick-Walter-Exercises/tree/5208594a44a9d6f3d2ce3ae0aaa73014e6fcad99); active.
+
+No qualifying proposal was recorded in the dated review; this does not establish absence of possible improvements.
+
+## 2026-12-25
+
+Source revision: Default branch `main` at [`5208594a44a9`](https://github.com/hrabanazviking/Python-for-Non-Programers-Nick-Walter-Exercises/tree/5208594a44a9d6f3d2ce3ae0aaa73014e6fcad99); active.
+
+No qualifying proposal was recorded in the dated review; this does not establish absence of possible improvements.
+
+## 2026-12-26
+
+Source revision: Default branch `main` at [`5208594a44a9`](https://github.com/hrabanazviking/Python-for-Non-Programers-Nick-Walter-Exercises/tree/5208594a44a9d6f3d2ce3ae0aaa73014e6fcad99); active.
+
+No qualifying proposal was recorded in the dated review; this does not establish absence of possible improvements.
+
+## 2026-12-27
+
+Source revision: Default branch `main` at [`5208594a44a9`](https://github.com/hrabanazviking/Python-for-Non-Programers-Nick-Walter-Exercises/tree/5208594a44a9d6f3d2ce3ae0aaa73014e6fcad99); active.
+
+No qualifying proposal was recorded in the dated review; this does not establish absence of possible improvements.
