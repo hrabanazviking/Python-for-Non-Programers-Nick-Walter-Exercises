@@ -111,3 +111,16 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static sample
 
 Coverage note: 1 substantive proposals supported by this sampled scope; no padding or runtime proof.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`381e8bc085f1`](https://github.com/hrabanazviking/Python-for-Non-Programers-Nick-Walter-Exercises/tree/381e8bc085f18e3d1cb53cb5348d37bd422d65a6); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **Variables** — Add a small accompanying exercise explanation differentiating an integer day from a string representation of a date.
+   - Payoff: Preserves educational scope without introducing complexity.
+   - Check: Walk through expected printed value and type in a toy example.
+
+Coverage note: 1 qualifying public proposal; bounded sample, no code changes or tests executed.
